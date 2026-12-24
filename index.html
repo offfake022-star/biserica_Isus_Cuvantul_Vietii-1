@@ -16,6 +16,7 @@
   <script src="https://cdn.tailwindcss.com"></script>
 
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
 
@@ -581,6 +582,116 @@ nav a:hover::after {
     margin-bottom: -30px;
 }
 
+/* =====================================
+   LOGO BISERICĂ - HEADER
+   ===================================== */
+
+.church-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  overflow: visible;
+  text-decoration: none;
+}
+
+.church-symbol {
+  width: 68px;
+  height: 64px;
+  flex-shrink: 0;
+}
+
+.church-divider {
+  width: 2px;
+  height: 48px;
+  background: #d4a62a;
+  flex-shrink: 0;
+}
+
+.church-brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  color: #082e59;
+}
+
+.church-name {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: 0;
+  color: #082e59;
+}
+
+.church-first {
+  display: block;
+  font-size: 26px;
+}
+
+.church-second {
+  display: block;
+  font-size: 19px;
+  white-space: nowrap;
+}
+
+.church-underline {
+  width: 100%;
+  height: 9px;
+  margin-top: 2px;
+}
+
+.church-subtitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: "Great Vibes", cursive;
+  font-size: 18px;
+  line-height: 1.15;
+  white-space: nowrap;
+  color: #082e59;
+}
+
+.church-subtitle::before,
+.church-subtitle::after {
+  content: "";
+  height: 2px;
+  flex: 1;
+  background: #d4a62a;
+}
+
+/* TELEFON */
+@media (max-width: 767px) {
+  .church-brand {
+    gap: 6px;
+  }
+
+  .church-symbol {
+    width: 46px;
+    height: 46px;
+  }
+
+  .church-divider {
+    height: 35px;
+  }
+
+  .church-first {
+    font-size: 19px;
+  }
+
+  .church-second {
+    font-size: 13px;
+  }
+
+  .church-subtitle {
+    font-size: 13px;
+  }
+
+  .church-underline {
+    height: 6px;
+  }
+}
+
   </style>
 
   <script 
@@ -597,81 +708,92 @@ nav a:hover::after {
 <div class="w-full min-h-[64px] px-4 sm:px-6 py-2 flex items-center justify-between">  
     <!-- Logo + Titlu -->
 <!-- Logo + Titlu -->
-<a href="#acasa" class="flex items-center gap-3 shrink-0">
+<a href="#acasa" class="church-brand">
 
-  <!-- LOGO -->
-<div class="logo-animate flex items-center justify-center w-10 h-10 md:w-12 md:h-12">
+  <!-- SIMBOLUL BISERICII -->
+  <svg class="church-symbol"
+       xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 140 130"
+       aria-hidden="true">
 
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 120 120"
-      class="w-full h-full"
-      fill="none">
+    <!-- Cercul albastru -->
+    <path d="M24 102
+             A55 55 0 1 1 116 102"
+          fill="none"
+          stroke="#082e59"
+          stroke-width="4"/>
 
-      <!-- Cerc -->
-      <circle
-        cx="60"
-        cy="60"
-        r="54"
-        stroke="#17365d"
-        stroke-width="3"/>
+    <!-- Crucea aurie -->
+    <path d="M65 22 H75 V39 H94 V49 H75
+             V77 L70 91 L65 77 V49 H46 V39 H65 Z"
+          fill="#e5af20"/>
 
-      <!-- Cruce -->
-      <path
-        d="M60 18 V62"
-        stroke="#d4a62a"
-        stroke-width="5"
-        stroke-linecap="round"/>
+    <!-- Biblia deschisă -->
+    <path d="M70 105
+             Q49 92 28 100
+             L38 75
+             Q55 73 70 91
+             Q85 73 102 75
+             L112 100
+             Q91 92 70 105 Z"
+          fill="#082e59"/>
 
-      <path
-        d="M47 32 H73"
-        stroke="#d4a62a"
-        stroke-width="5"
-        stroke-linecap="round"/>
+    <!-- Pagini stânga -->
+    <path d="M39 80 Q55 78 67 94
+             M36 86 Q53 83 67 98
+             M33 93 Q52 89 67 102"
+          fill="none"
+          stroke="white"
+          stroke-width="2.5"/>
 
-      <!-- Carte -->
-      <path
-        d="M28 78
-           Q45 60 60 74
-           Q75 60 92 78"
-        stroke="#17365d"
-        stroke-width="3"
-        fill="none"
-        stroke-linecap="round"/>
+    <!-- Pagini dreapta -->
+    <path d="M101 80 Q85 78 73 94
+             M104 86 Q87 83 73 98
+             M107 93 Q88 89 73 102"
+          fill="none"
+          stroke="white"
+          stroke-width="2.5"/>
 
-      <path
-        d="M36 44
-           Q48 40 58 50
-           V82
-           Q47 72 36 76 Z"
-        stroke="#17365d"
-        stroke-width="2.5"
-        fill="none"/>
+    <!-- Ornamentul auriu de jos -->
+    <path d="M3 122
+             Q28 101 59 109
+             Q70 112 84 108
+             Q110 102 137 116
+             Q114 110 89 118
+             Q72 124 54 117
+             Q29 110 3 122 Z"
+          fill="#d9a51c"/>
+  </svg>
 
-      <path
-        d="M84 44
-           Q72 40 62 50
-           V82
-           Q73 72 84 76 Z"
-        stroke="#17365d"
-        stroke-width="2.5"
-        fill="none"/>
+  <!-- LINIA VERTICALĂ -->
+  <span class="church-divider"></span>
 
+  <!-- DENUMIREA BISERICII -->
+  <div class="church-brand-text">
+
+    <div class="church-name"
+         data-i18n-html="site_name">
+      <span class="church-first">ISUS –</span>
+      <span class="church-second">CUVÂNTUL VIEȚII</span>
+    </div>
+
+    <!-- LINIA AURIE CURBATĂ -->
+    <svg class="church-underline"
+         viewBox="0 0 400 15"
+         preserveAspectRatio="none"
+         aria-hidden="true">
+      <path d="M0 14 Q200 -14 400 14
+               Q200 0 0 14 Z"
+            fill="#d4a62a"/>
     </svg>
 
-  </div>
-
-  <!-- TEXT -->
-  <div class="flex flex-col leading-tight">
-
-<span
-  class="text-[18px] md:text-[24px] font-black uppercase tracking-[0.08em] text-[#17365d]"
-  data-i18n-html="site_name">
-  ISUS <span class="text-[#1f2937] font-light"> - CUVÂNTUL VIEȚII</span>
-</span>
+    <!-- SUBTITLUL -->
+    <div class="church-subtitle"
+         data-i18n="hero_subtitle">
+      Biserica Penticostală din Lozova
+    </div>
 
   </div>
-
 </a>
 
     <!-- Desktop Menu -->
@@ -1862,6 +1984,7 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
 const translations = {
   ro: {
     site_name: 'ISUS <span class="text-[#1f2937] font-light"> - CUVÂNTUL VIEȚII</span>',
+    site_name: '<span class="church-first">ISUS –</span><span class="church-second">CUVÂNTUL VIEȚII</span>',
     verse: '„Cuvântul Tău este o candelă pentru picioarele mele.”',
     welcome_verse: '„Fiindcă atât de mult a iubit Dumnezeu lumea, că a dat pe singurul Lui Fiu, pentru ca oricine crede în El să nu piară, ci să aibă viață veșnică.”',
     verse_ref: 'Ioan 3:16',
@@ -2002,6 +2125,7 @@ const translations = {
 
   en: {
     site_name: 'JESUS <span class="text-[#1f2937] font-light"> - WORD OF LIFE</span>',
+    site_name: '<span class="church-first">JESUS –</span><span class="church-second">WORD OF LIFE</span>',
     verse: '“Your word is a lamp to my feet.”',
     welcome_verse: '“For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.”',
     verse_ref: 'John 3:16',
@@ -2141,6 +2265,7 @@ const translations = {
 
   ru: {
     site_name: 'ИИСУС <span class="text-[#1f2937] font-light"> - СЛОВО ЖИЗНИ</span>',
+    site_name: '<span class="church-first">ИИСУС –</span><span class="church-second">СЛОВО ЖИЗНИ</span>',
     verse: '«Слово Твоё — светильник ноге моей.»',
     welcome_verse: '«Ибо так возлюбил Бог мир, что отдал Сына Своего Единородного, чтобы всякий верующий в Него не погиб, но имел жизнь вечную.»',
     verse_ref: 'Иоанна 3:16',
