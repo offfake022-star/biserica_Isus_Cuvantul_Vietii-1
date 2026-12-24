@@ -816,7 +816,7 @@ nav a:hover::after {
 <div class="lg:hidden flex items-center shrink-0">
       <button id="menu-btn"
               class="p-2 rounded-xl bg-[#41678f]/10"
-              aria-label="Deschide meniul">
+              data-i18n-aria-label="menu_open">
 
         <svg class="w-6 h-6 text-[#41678f]"
              fill="none"
@@ -1089,7 +1089,7 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
   <button
     class="gallery-control gallery-control-left"
     onclick="scrollGalleryLeft(event)"
-    aria-label="Derulează spre stânga">
+    data-i18n-aria-label="gallery_left">
     <span>‹</span>
   </button>
 
@@ -1102,53 +1102,53 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
 
     <!-- cele 6 imagini originale -->
     <div class="gallery-item" onclick="openGallery(0)">
-      <img src="images/galerie1.jpg" alt="Galerie 1">
+      <img src="images/galerie1.jpg" data-i18n-alt="gallery_image">
     </div>
 
     <div class="gallery-item" onclick="openGallery(1)">
-      <img src="images/galerie2.jpg" alt="Galerie 2">
+      <img src="images/galerie2.jpg" data-i18n-alt="gallery_image">
     </div>
 
     <div class="gallery-item" onclick="openGallery(2)">
-      <img src="images/galerie3.jpg" alt="Galerie 3">
+      <img src="images/galerie3.jpg" data-i18n-alt="gallery_image">
     </div>
 
     <div class="gallery-item" onclick="openGallery(3)">
-      <img src="images/galerie4.jpg" alt="Galerie 4">
+      <img src="images/galerie4.jpg" data-i18n-alt="gallery_image">
     </div>
 
     <div class="gallery-item" onclick="openGallery(4)">
-      <img src="images/galerie5.jpg" alt="Galerie 5">
+      <img src="images/galerie5.jpg" data-i18n-alt="gallery_image">
     </div>
 
     <div class="gallery-item" onclick="openGallery(5)">
-      <img src="images/galerie6.jpg" alt="Galerie 6">
+      <img src="images/galerie6.jpg" data-i18n-alt="gallery_image">
     </div>
 
     <!-- DUPLICATE PENTRU ANIMAȚIA CONTINUĂ -->
 
     <div class="gallery-item" onclick="openGallery(0)">
-      <img src="images/galerie1.jpg" alt="Galerie 1">
+      <img src="images/galerie1.jpg" data-i18n-alt="gallery_image">
     </div>
 
     <div class="gallery-item" onclick="openGallery(1)">
-      <img src="images/galerie2.jpg" alt="Galerie 2">
+      <img src="images/galerie2.jpg" data-i18n-alt="gallery_image">
     </div>
 
     <div class="gallery-item" onclick="openGallery(2)">
-      <img src="images/galerie3.jpg" alt="Galerie 3">
+      <img src="images/galerie3.jpg" data-i18n-alt="gallery_image">
     </div>
 
     <div class="gallery-item" onclick="openGallery(3)">
-      <img src="images/galerie4.jpg" alt="Galerie 4">
+      <img src="images/galerie4.jpg" data-i18n-alt="gallery_image">
     </div>
 
     <div class="gallery-item" onclick="openGallery(4)">
-      <img src="images/galerie5.jpg" alt="Galerie 5">
+      <img src="images/galerie5.jpg" data-i18n-alt="gallery_image">
     </div>
 
     <div class="gallery-item" onclick="openGallery(5)">
-      <img src="images/galerie6.jpg" alt="Galerie 6">
+      <img src="images/galerie6.jpg" data-i18n-alt="gallery_image">
     </div>
 
     </div>
@@ -1159,7 +1159,7 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
   <button
     class="gallery-control gallery-control-right"
     onclick="scrollGalleryRight(event)"
-    aria-label="Derulează spre dreapta">
+    data-i18n-aria-label="gallery_right">
     <span>›</span>
   </button>
 
@@ -1176,13 +1176,13 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
 
   <button class="gallery-close"
           onclick="closeGallery()"
-          aria-label="Închide">
+          data-i18n-aria-label="gallery_close">
     &times;
   </button>
 
   <button class="gallery-arrow gallery-prev"
           onclick="previousGallery(event)"
-          aria-label="Imaginea precedentă">
+          data-i18n-aria-label="gallery_previous">
     &#10094;
   </button>
 
@@ -1197,7 +1197,7 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
 
   <button class="gallery-arrow gallery-next"
           onclick="nextGallery(event)"
-          aria-label="Imaginea următoare">
+          data-i18n-aria-label="gallery_next">
     &#10095;
   </button>
 
@@ -1499,6 +1499,7 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
   </div>
 </section>
 
+
 <!-- Donații -->
 <section id="donatii" class="scroll-mt-24 py-24 px-6 bg-white reveal">
   <div class="max-w-6xl mx-auto">
@@ -1524,6 +1525,7 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
 
       <!-- DONAȚII PRIN MIA -->
       <div class="hero-btn bg-[#17365d] text-white rounded-[28px] p-8 shadow-xl">
+
         <h3 class="text-2xl font-bold mb-4" data-i18n="mia_qr">
           MIA QR
         </h3>
@@ -1535,14 +1537,17 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
         <img
           src="images/qr-mia.png"
           alt="QR MIA"
+          data-i18n-alt="mia_image"
           class="w-64 h-64 object-contain bg-white rounded-2xl p-3 mx-auto mb-8"
         >
+
       </div>
 
       <!-- TRANSFER BANCAR -->
       <div class="hero-btn bg-white rounded-[28px] p-8 md:p-10 shadow-xl border border-gray-100">
 
         <div class="flex items-center gap-4 mb-8">
+
           <div class="w-14 h-14 shrink-0 rounded-2xl bg-[#17365d] flex items-center justify-center text-white text-2xl">
             🏦
           </div>
@@ -1558,9 +1563,11 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
               Donează prin transfer bancar
             </p>
           </div>
+
         </div>
 
         <div class="bg-[#f8fafc] rounded-2xl p-6 md:p-7">
+
           <div class="space-y-6 text-gray-700">
 
             <!-- IBAN -->
@@ -1571,6 +1578,7 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
               </p>
 
               <div class="flex flex-wrap items-center gap-3">
+
                 <span id="iban-mdl"
                       class="font-semibold text-[#17365d] break-all">
                   MD21ML000002259A66134461
@@ -1589,6 +1597,7 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
                       data-i18n="copied">
                   Copiat!
                 </span>
+
               </div>
             </div>
 
@@ -1606,8 +1615,9 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
 
             <!-- SWIFT / BIC -->
             <div>
-              <p class="text-sm font-semibold text-gray-500 mb-2">
-                SWIFT / BIC
+              <p class="text-sm font-semibold text-gray-500 mb-2"
+                data-i18n="swift_label">
+                SWIFT / BIC code:
               </p>
 
               <p class="font-semibold text-[#17365d]">
@@ -1635,6 +1645,7 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
     </div>
   </div>
 </section>
+
 
 
 <!-- Contact -->
@@ -1764,36 +1775,34 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
 <script>
 const translations = {
   ro: {
-site_name: 'ISUS <span class="text-[#1f2937] font-light"> - CUVÂNTUL VIEȚII</span>',
+    site_name: 'ISUS <span class="text-[#1f2937] font-light"> - CUVÂNTUL VIEȚII</span>',
     verse: '„Cuvântul Tău este o candelă pentru picioarele mele.”',
     welcome_verse: '„Fiindcă atât de mult a iubit Dumnezeu lumea, că a dat pe singurul Lui Fiu, pentru ca oricine crede în El să nu piară, ci să aibă viață veșnică.”',
     verse_ref: 'Ioan 3:16',
     home: 'Acasă',
     about: 'Despre',
-    program_heading: 'Service Schedule',
-    program1: '<strong>Duminică:</strong> Adunare Lozova - 10:00 & Adunare Vorniceni - 16:00',
-    program2: '<strong>Miercuri:</strong> Seara de rugăciune - 18:00',
+    program_heading: 'Program',
+    program1: '<strong>Duminică:</strong> Adunare Lozova - 10:00 și Adunare Vorniceni - 16:00',
+    program2: '<strong>Miercuri:</strong> Seară de rugăciune - 18:00',
     program3: '<strong>Sâmbătă:</strong> Clubul copiilor - 14:00',
 
-announcements: "Anunțuri",
+    announcements: 'Anunțuri',
+    announcements1: 'Anunțuri și evenimente',
 
-announcements1: "Anunțuri & Evenimente",
+    post_date_1: 'Seara de rugăciune regională – 30 octombrie 2026',
+    post_time_1: 'Ora 18:00',
+    post_location_1: 'Biserica Creștină Penticostală „Betel” din satul Micleușeni, raionul Strășeni',
+    post_descr_1: 'Vino alături de noi la o seară specială de rugăciune.',
 
-post_date_1: "Seara de rugăciune regională – 30 octombrie 2026",
-post_time_1: "Ora 18:00",
-post_location_1: "Biserica Creștină Penticostală „Betel” din satul Micleușeni, raionul Strășeni",
-post_descr_1: "Vino alături de noi într-o zi specială de rugăciune.",
+    post_date_2: 'Evanghelizare – 18 decembrie 2026',
+    post_time_2: 'Ora 18:00',
+    post_location_2: 'Biserica „Isus - Cuvântul Vieții” din Lozova',
+    post_descr_2: 'Vă invităm cu drag la o seară specială de evanghelizare.',
 
-post_date_2: "Evanghelizare – 18 decembrie 2026",
-post_time_2: "Ora 18:00",
-post_location_2: "Biserica Isus - Cuvântul Vieții din Lozova",
-post_descr_2: "Vă invităm cu drag la o zi specială de evanghelizare.",
-
-post_date_3: "Program special pentru adolescenți, organizat de către o echipă din America – 19 decembrie 2026",
-post_time_3: "Ora 18:00",
-post_location_3: "Biserica Betania din orașul Nisporeni",
-post_descr_3: "Invităm toți adolescenții la o întâlnire specială cu o echipă din America, pentru a petrece timp împreună și a învăța mai multe despre credință și viața creștină.",
-
+    post_date_3: 'Program special pentru adolescenți, organizat de o echipă din America – 19 decembrie 2026',
+    post_time_3: 'Ora 18:00',
+    post_location_3: 'Biserica „Betania” din orașul Nisporeni',
+    post_descr_3: 'Invităm toți adolescenții la o întâlnire specială cu o echipă din America, pentru a petrece timp împreună și a învăța mai multe despre credință și viața creștină.',
 
     contact: 'Contact',
     contact_heading: 'Contactează-ne',
@@ -1808,405 +1817,465 @@ post_descr_3: "Invităm toți adolescenții la o întâlnire specială cu o echi
     message: 'Mesaj',
     submit: 'Trimite',
     follow_us: 'Urmărește-ne pe pagina noastră de',
-    title: 'Isus Cuvântul Vieții',
-    about_heading: 'Despre Biserică',
-    about_text: 'Scopul Bisericii "Isus Cuvântul Vieții" din Lozova este de a vesti Evanghelia Domnului Isus Hristos și de a îndruma oamenii spre o relație vie cu Dumnezeu. Dorința noastră este ca fiecare suflet să cunoască dragostea lui Dumnezeu, să trăiască după Cuvântul Său și să crească în credință, dragoste și unitate.',
+    title: 'Isus - Cuvântul Vieții',
+    about_heading: 'Despre biserică',
+    about_text: 'Scopul Bisericii „Isus - Cuvântul Vieții” din Lozova este de a vesti Evanghelia Domnului Isus Hristos și de a îndruma oamenii spre o relație vie cu Dumnezeu. Dorința noastră este ca fiecare suflet să cunoască dragostea lui Dumnezeu, să trăiască după Cuvântul Său și să crească în credință, dragoste și unitate.',
     email_placeholder: 'Email',
     instagram: 'Instagram',
     or: 'sau',
     facebook: 'Facebook',
     form_success: 'Mesajul a fost trimis cu succes!',
     form_error: 'A apărut o problemă. Încearcă din nou.',
-    form_network_error: 'A apărut o eroare. Verifică internetul și încearcă din nou.',
-    email_error: 'Te rugăm să introduci o adresă de email validă (ex: nume@email.com)',
+    form_network_error: 'A apărut o eroare. Verifică conexiunea la internet și încearcă din nou.',
+    email_error: 'Te rugăm să introduci o adresă de email validă (ex.: nume@email.com)',
 
-    gallery: "Galerie",
-    gallery_title: "Momente din biserică",
-    gallery_text: "Diferite momente și evenimente din viața bisericii noastre.",
+    gallery: 'Galerie',
+    gallery_title: 'Momente din biserică',
+    gallery_text: 'Diferite momente și evenimente din viața bisericii noastre.',
 
-    about_title: "Despre Biserică",
-    about_goal_title: "Viziunea noastră",
-    about_goal_text: "Să fim o lumină în satul nostru și dincolo de el, vestind dragostea lui Dumnezeu prin credință, unitate și slujire.",
+    about_title: 'Despre biserică',
+    about_goal_title: 'Viziunea noastră',
+    about_goal_text: 'Să fim o lumină în satul nostru și dincolo de el, vestind dragostea lui Dumnezeu prin credință, unitate și slujire.',
 
-    faith_value: "Credință",
-    love_value: "Dragoste",
-    unity_value: "Unitate",
+    faith_value: 'Credință',
+    love_value: 'Dragoste',
+    unity_value: 'Unitate',
 
-    donate: "Donații",
+    donate: 'Donații',
 
-    hero_subtitle: "Biserica Penticostală din Lozova",
-    see_program: "Vezi programul",
-    contact_us_btn: "Contactează-ne",
+    hero_subtitle: 'Biserica Penticostală din Lozova',
+    see_program: 'Vezi programul',
+    contact_us_btn: 'Contactează-ne',
 
-    sunday: "Duminică",
-    service: "Adunare",
-    lozova_service: "Lozova - 10:00",
+    sunday: 'Duminică',
+    service: 'Adunare',
+    lozova_service: 'Lozova - 10:00',
     vorniceni_service: 'Vorniceni - 16:00',
 
-    wednesday: "Miercuri",
-    prayer: "Rugăciune",
+    wednesday: 'Miercuri',
+    prayer: 'Rugăciune',
 
-    saturday: "Sâmbătă",
-    kids_club: "Clubul copiilor",
-    time_14: "Ora 14:00",
+    saturday: 'Sâmbătă',
+    kids_club: 'Clubul copiilor',
+    time_14: 'Ora 14:00',
 
     tuesday: 'Marți',
     friday: 'Vineri',
-    youth_evening: 'Seara de tineri',
+    youth_evening: 'Seara de tineret',
     prayer_time: 'Ora 18:00',
     time_17: 'Ora 17:00',
-    teen_evening: "Seara de adolescenți",
+    teen_evening: 'Seara adolescenților',
 
-    word_of_god: "Cuvântul lui Dumnezeu",
-    read_bible_daily: "Citește Biblia zilnic",
+    word_of_god: 'Cuvântul lui Dumnezeu',
+    read_bible_daily: 'Citește Biblia zilnic',
+    bible_quote: '„Toată Scriptura este insuflată de Dumnezeu și de folos ca să învețe, să mustre, să îndrepte și să dea înțelepciune.”',
+    read_bible_btn: 'Citește Biblia',
+    verse_of_day: 'Versetul zilei',
 
-    bible_quote: "„Toată Scriptura este insuflată de Dumnezeu și de folos ca să învețe, să mustre, să îndrepte și să dea înțelepciune.”",
+    generosity: 'Generozitate',
+    support_ministry: 'Susține lucrarea',
+    iban_label: 'IBAN:',
+    bank_label: 'Banca:',
+    donation_text: 'Donația ta ajută la susținerea lucrării bisericii, a activităților și a proiectelor dedicate comunității.',
 
-    read_bible_btn: "Citește Biblia",
-
-    verse_of_day: "Versetul zilei",
-
-    generosity: "Generozitate",
-    support_ministry: "Susține lucrarea",
-    iban_label: "IBAN:",
-    bank_label: "Banca:",
-    donation_text: "Donația ta ajută la susținerea lucrării bisericii, a activităților și a proiectelor dedicate comunității.",
-
-    mia_qr: "MIA QR",
-    mia_text: "Donează rapid și sigur prin MIA, scanând codul QR.",
+    mia_qr: 'MIA QR',
+    mia_text: 'Donează rapid și sigur prin MIA, scanând codul QR.',
     bank_transfer_subtitle: 'Donează prin transfer bancar',
     beneficiary_label: 'Beneficiar',
     copy: 'Copiază',
     copied: 'Copiat!',
-    bank_transfer: "Transfer bancar",
+    bank_transfer: 'Transfer bancar',
 
-    footer_subtitle: "Biserica Penticostală din Lozova",
-    all_rights_reserved: "Toate drepturile rezervate.",
-    resources: "Resurse",
-    get_involved: "Implică-te",
-    post_time_1: "Ora 18:00",
-    post_days_3: "Luni – Miercuri",
-    post_time_3: "Orele 09:00 – 15:00",
-    post_location_1: 'Biserica Penticostală din Vorniceni, lângă primărie',
-    post_location_3: 'Biserica Penticostală din Vorniceni, lângă primărie',
-    event_label: "Eveniment",
-    kids_label: "Copii",
-    kids_youth_label: "COPII & TINERI",
-    timothy_ref: "2 Timotei 3:16",
-    footer_church_name: "ISUS - CUVÂNTUL VIEȚII",
-    copyright_text: "© 2026 Isus Cuvântul Vieții, Lozova.",
-    page_title: "Biserica Isus Cuvântul Vieții Lozova"
-          },
+    footer_subtitle: 'Biserica Penticostală din Lozova',
+    all_rights_reserved: 'Toate drepturile rezervate.',
+    resources: 'Resurse',
+    get_involved: 'Implică-te',
+    post_days_3: 'Luni – Miercuri',
+    event_label: 'Eveniment',
+    kids_label: 'Copii',
+    kids_youth_label: 'COPII ȘI TINERI',
+    timothy_ref: '2 Timotei 3:16',
+    footer_church_name: 'ISUS - CUVÂNTUL VIEȚII',
+    copyright_text: '© 2026 Isus - Cuvântul Vieții, Lozova.',
+    page_title: 'Biserica Isus - Cuvântul Vieții Lozova',
+    menu_open: 'Deschide meniul',
+    gallery_left: 'Derulează spre stânga',
+    gallery_right: 'Derulează spre dreapta',
+    gallery_close: 'Închide',
+    gallery_previous: 'Imaginea precedentă',
+    gallery_next: 'Imaginea următoare',
+    gallery_image: 'Imagine din galerie',
+    hero_image: 'Imagine principală',
+    mia_image: 'Cod QR MIA',
+    bank_name: 'BC „Moldindconbank” S.A.',
+    swift_label: 'Cod SWIFT / BIC:',
+    beneficiary_name: 'UNGUREANU ELIZA',
+    footer_instagram: 'Instagram',
+    footer_facebook: 'Facebook'
+  },
 
   en: {
     site_name: 'JESUS <span class="text-[#1f2937] font-light"> - WORD OF LIFE</span>',
     verse: '“Your word is a lamp to my feet.”',
-    iban_label: "IBAN:",
-    bank_label: "Bank:",
     welcome_verse: '“For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.”',
     verse_ref: 'John 3:16',
     home: 'Home',
     about: 'About',
-    program_heading: 'Program',
-    program1: '<strong>Sunday:</strong> Lozova Gathering - 10:00 & Vorniceni Gathering - 16:00',
-    program2: '<strong>Wednesday:</strong> Prayer Evening - 18:00',
-    program3: '<strong>Saturday:</strong> Children Club - 14:00',
+    program_heading: 'Schedule',
+    program1: '<strong>Sunday:</strong> Lozova Service - 10:00 and Vorniceni Service - 16:00',
+    program2: '<strong>Wednesday:</strong> Prayer Meeting - 6:00 PM',
+    program3: '<strong>Saturday:</strong> Children’s Club - 2:00 PM',
 
+    announcements: 'Announcements',
+    announcements1: 'Announcements and Events',
 
-announcements: "Announcements",
+    post_date_1: 'Regional Prayer Meeting – October 30, 2026',
+    post_time_1: '6:00 PM',
+    post_location_1: 'Bethel Pentecostal Christian Church in Micleușeni village, Strășeni district',
+    post_descr_1: 'Join us for a special evening of prayer.',
 
-announcements1: "Announcements & Events",
+    post_date_2: 'Evangelistic Service – December 18, 2026',
+    post_time_2: '6:00 PM',
+    post_location_2: 'Jesus - Word of Life Church in Lozova',
+    post_descr_2: 'We warmly invite you to a special evangelistic service.',
 
-post_date_1: "Regional Prayer Evening – October 30, 2026",
-post_time_1: "6:00 PM",
-post_location_1: "Bethel Pentecostal Christian Church in Micleușeni village, Strășeni district",
-post_descr_1: "Join us for a special day of prayer.",
-
-post_date_2: "Evangelistic Service – December 18, 2026",
-post_time_2: "6:00 PM",
-post_location_2: "Jesus - Word of Life Church in Lozova",
-post_descr_2: "We warmly invite you to a special evangelistic service.",
-
-post_date_3: "Special Program for Teenagers, Organized by a Team from America – December 19, 2026",
-post_time_3: "6:00 PM",
-post_location_3: "Bethany Church in Nisporeni",
-post_descr_3: "We invite all teenagers to a special gathering with a team from America, to spend time together and learn more about faith and Christian life.",
-
-
+    post_date_3: 'Special Program for Teenagers, Organized by a Team from America – December 19, 2026',
+    post_time_3: '6:00 PM',
+    post_location_3: 'Bethany Church in the city of Nisporeni',
+    post_descr_3: 'We invite all teenagers to a special gathering with a team from America, to spend time together and learn more about faith and Christian life.',
 
     contact: 'Contact',
     contact_heading: 'Contact Us',
     contact_label: 'Contact Details',
     address_label: 'Address:',
-    address: 'Str. Principală 10, Lozova, Moldova',
+    address: '10 Principală Street, Lozova, Moldova',
     phone_label: 'Phone:',
     phone: '+37378448654',
-    email_placeholder: 'Email',
     email_label: 'Email:',
     email: 'contact@isuscuvantulvietii.md',
     name: 'Name',
     message: 'Message',
     submit: 'Send',
-    follow_us: 'Follow us on',
-    title: 'Jesus Word of Life',
+    follow_us: 'Follow us on our',
+    title: 'Jesus - Word of Life',
     about_heading: 'About the Church',
-    about_text: 'The purpose of the "Jesus Word of Life" Church in Lozova is to preach the Gospel of the Lord Jesus Christ and to guide people into a living relationship with God. Our desire is that every soul may come to know God\'s love, live according to His Word, and grow in faith, love, and unity.',
+    about_text: 'The purpose of the Jesus - Word of Life Church in Lozova is to preach the Gospel of the Lord Jesus Christ and guide people into a living relationship with God. Our desire is for every soul to know God’s love, live according to His Word, and grow in faith, love, and unity.',
+    email_placeholder: 'Email',
     instagram: 'Instagram',
     or: 'or',
     facebook: 'Facebook',
-    form_success: 'Your message was sent successfully!',
+    form_success: 'Your message has been sent successfully!',
     form_error: 'A problem occurred. Please try again.',
     form_network_error: 'An error occurred. Please check your internet connection and try again.',
     email_error: 'Please enter a valid email address (e.g. name@email.com)',
 
-    gallery: "Gallery",
-    gallery_title: "Moments from Church",
-    gallery_text: "Different moments and events from the life of our church.",
+    gallery: 'Gallery',
+    gallery_title: 'Moments at Our Church',
+    gallery_text: 'Different moments and events from the life of our church.',
 
-    about_title: "About the Church",
-    about_goal_title: "Our Vision",
-    about_goal_text: "To be a light in our village and beyond, proclaiming God's love through faith, unity, and service.",
+    about_title: 'About the Church',
+    about_goal_title: 'Our Vision',
+    about_goal_text: 'To be a light in our village and beyond, proclaiming God’s love through faith, unity, and service.',
 
-    faith_value: "Faith",
-    love_value: "Love",
-    unity_value: "Unity",
+    faith_value: 'Faith',
+    love_value: 'Love',
+    unity_value: 'Unity',
 
-    donate: "Donations",
+    donate: 'Donations',
 
-    hero_subtitle: "Pentecostal Church in Lozova",
-    see_program: "View Program",
-    contact_us_btn: "Contact Us",
+    hero_subtitle: 'Pentecostal Church in Lozova',
+    see_program: 'View Schedule',
+    contact_us_btn: 'Contact Us',
 
-    sunday: "Sunday",
-    service: "Service",
-    lozova_service: "Lozova - 10:00",
+    sunday: 'Sunday',
+    service: 'Service',
+    lozova_service: 'Lozova - 10:00 AM',
     vorniceni_service: 'Vorniceni - 4:00 PM',
 
-    wednesday: "Wednesday",
-    prayer: "Prayer",
-    saturday: "Saturday",
-    kids_club: "Kids Club",
-    time_14: "2:00 PM",
+    wednesday: 'Wednesday',
+    prayer: 'Prayer Meeting',
+
+    saturday: 'Saturday',
+    kids_club: 'Children’s Club',
+    time_14: '2:00 PM',
 
     tuesday: 'Tuesday',
     friday: 'Friday',
     youth_evening: 'Youth Evening',
     prayer_time: '6:00 PM',
     time_17: '5:00 PM',
-    teen_evening: "Teen Evening",
-    word_of_god: "The Word of God",
-    read_bible_daily: "Read the Bible Daily",
+    teen_evening: 'Teenagers’ Evening',
 
-    bible_quote: "“All Scripture is God-breathed and is useful for teaching, rebuking, correcting and training in righteousness.”",
+    word_of_god: 'The Word of God',
+    read_bible_daily: 'Read the Bible Daily',
+    bible_quote: '“All Scripture is God-breathed and is useful for teaching, rebuking, correcting and training in righteousness.”',
+    read_bible_btn: 'Read the Bible',
+    verse_of_day: 'Verse of the Day',
 
-    read_bible_btn: "Read the Bible",
+    generosity: 'Generosity',
+    support_ministry: 'Support the Ministry',
+    iban_label: 'IBAN:',
+    bank_label: 'Bank:',
+    donation_text: 'Your donation helps support the church ministry, activities, and projects dedicated to the community.',
 
-    verse_of_day: "Verse of the Day",
-
-    generosity: "Generosity",
-    support_ministry: "Support the Ministry",
-
-    donation_text: "Your donation helps support the church ministry, activities, and projects dedicated to the community.",
-
-    mia_qr: "MIA QR",
-    mia_text: "Donate quickly and securely through MIA by scanning the QR code.",
+    mia_qr: 'MIA QR',
+    mia_text: 'Donate quickly and securely through MIA by scanning the QR code.',
     bank_transfer_subtitle: 'Donate by bank transfer',
     beneficiary_label: 'Beneficiary',
     copy: 'Copy',
     copied: 'Copied!',
-    bank_transfer: "Bank Transfer",
+    bank_transfer: 'Bank Transfer',
 
-    footer_subtitle: "Pentecostal Church in Lozova",
-    all_rights_reserved: "All rights reserved.",
-    resources: "Resources",
-    get_involved: "Get Involved",
-    post_time_1: "6:00 PM",
-    post_days_3: "Monday – Wednesday",
-    post_time_3: "09:00 AM – 03:00 PM",
-    post_location_1: 'Pentecostal Church in Vorniceni, near the town hall',
-    post_location_3: 'Pentecostal Church in Vorniceni, near the town hall',
-    event_label: "Event",
-    kids_label: "Children",
-    kids_youth_label: "CHILDREN & YOUTH",
-    timothy_ref: "2 Timothy 3:16",
-    footer_church_name: "JESUS - THE WORD OF LIFE",
-    copyright_text: "© 2026 Jesus Word of Life, Lozova.",
-    page_title: "Jesus Word of Life Church Lozova"
-    },
+    footer_subtitle: 'Pentecostal Church in Lozova',
+    all_rights_reserved: 'All rights reserved.',
+    resources: 'Resources',
+    get_involved: 'Get Involved',
+    post_days_3: 'Monday – Wednesday',
+    event_label: 'Event',
+    kids_label: 'Children',
+    kids_youth_label: 'CHILDREN AND YOUTH',
+    timothy_ref: '2 Timothy 3:16',
+    footer_church_name: 'JESUS - WORD OF LIFE',
+    copyright_text: '© 2026 Jesus - Word of Life, Lozova.',
+    page_title: 'Jesus - Word of Life Church Lozova',
+    menu_open: 'Open menu',
+    gallery_left: 'Scroll left',
+    gallery_right: 'Scroll right',
+    gallery_close: 'Close',
+    gallery_previous: 'Previous image',
+    gallery_next: 'Next image',
+    gallery_image: 'Gallery image',
+    hero_image: 'Main image',
+    mia_image: 'MIA QR code',
+    bank_name: 'Moldindconbank JSC',
+    swift_label: 'SWIFT / BIC code:',
+    beneficiary_name: 'UNGUREANU ELIZA',
+    footer_instagram: 'Instagram',
+    footer_facebook: 'Facebook'
+  },
 
   ru: {
-site_name: 'ИИСУС <span class="text-[#1f2937] font-light"> - СЛОВО ЖИЗНИ</span>',
-    verse: '«Слово Твое — светильник ноге моей.»',
-    iban_label: "IBAN:",
-    bank_label: "Банк:",
+    site_name: 'ИИСУС <span class="text-[#1f2937] font-light"> - СЛОВО ЖИЗНИ</span>',
+    verse: '«Слово Твоё — светильник ноге моей.»',
     welcome_verse: '«Ибо так возлюбил Бог мир, что отдал Сына Своего Единородного, чтобы всякий верующий в Него не погиб, но имел жизнь вечную.»',
-    verse_ref: 'Иоанн 3:16',
+    verse_ref: 'Иоанна 3:16',
     home: 'Главная',
     about: 'О нас',
     program_heading: 'Расписание',
-    program1: '<strong>Воскресенье:</strong> Служение в Лозове - 10:00 & Служение в Ворниченах - 16:00',
+    program1: '<strong>Воскресенье:</strong> Служение в Лозове - 10:00 и служение в Ворниченах - 16:00',
     program2: '<strong>Среда:</strong> Молитвенное собрание - 18:00',
     program3: '<strong>Суббота:</strong> Детский клуб - 14:00',
 
+    announcements: 'Объявления',
+    announcements1: 'Объявления и события',
 
-announcements: "Объявления",
+    post_date_1: 'Региональное молитвенное собрание – 30 октября 2026 года',
+    post_time_1: '18:00',
+    post_location_1: 'Христианская пятидесятническая церковь «Вефиль» в селе Миклеушены, Страшенский район',
+    post_descr_1: 'Присоединяйтесь к нам на особенный вечер молитвы.',
 
-announcements1: "Объявления и события",
+    post_date_2: 'Евангелизационное служение – 18 декабря 2026 года',
+    post_time_2: '18:00',
+    post_location_2: 'Церковь «Иисус - Слово Жизни» в Лозове',
+    post_descr_2: 'С радостью приглашаем вас на особенное евангелизационное служение.',
 
-post_date_1: "Региональный молитвенный вечер – 30 октября 2026 года",
-post_time_1: "18:00",
-post_location_1: "Христианская пятидесятническая церковь «Вефиль» в селе Миклеушены, Страшенский район",
-post_descr_1: "Присоединяйтесь к нам на особенный молитвенный вечер.",
-
-post_date_2: "Евангелизационное служение – 18 декабря 2026 года",
-post_time_2: "18:00",
-post_location_2: "Церковь «Иисус — Слово Жизни» в Лозове",
-post_descr_2: "С радостью приглашаем вас на особенное евангелизационное служение.",
-
-post_date_3: "Специальная программа для подростков, организованная командой из Америки – 19 декабря 2026 года",
-post_time_3: "18:00",
-post_location_3: "Церковь «Вифания» в городе Ниспорены",
-post_descr_3: "Приглашаем всех подростков на особенную встречу с командой из Америки, чтобы провести время вместе и узнать больше о вере и христианской жизни.",
+    post_date_3: 'Специальная программа для подростков, организованная командой из Америки – 19 декабря 2026 года',
+    post_time_3: '18:00',
+    post_location_3: 'Церковь «Вифания» в городе Ниспорены',
+    post_descr_3: 'Приглашаем всех подростков на особенную встречу с командой из Америки, чтобы провести время вместе и узнать больше о вере и христианской жизни.',
 
     contact: 'Контакты',
     contact_heading: 'Свяжитесь с нами',
     contact_label: 'Контактная информация',
     address_label: 'Адрес:',
-    address: 'Str. Principală 10, Lozova, Moldova',
+    address: 'ул. Принчипалэ, 10, Лозова, Молдова',
     phone_label: 'Телефон:',
     phone: '+37378448654',
     email_label: 'Эл. почта:',
-    email_placeholder: 'Эл. почта',
     email: 'contact@isuscuvantulvietii.md',
     name: 'Имя',
     message: 'Сообщение',
     submit: 'Отправить',
-    follow_us: 'Следите за нами на',
-    title: 'Иисус Слово Жизни',
+    follow_us: 'Следите за нами на нашей странице',
+    title: 'Иисус - Слово Жизни',
     about_heading: 'О церкви',
-    about_text: 'Цель церкви «Иисус Слово Жизни» в Лозове — проповедовать Евангелие Господа Иисуса Христа и направлять людей к живым отношениям с Богом. Наше желание — чтобы каждая душа познала любовь Божью, жила по Его Слову и возрастала в вере, любви и единстве.',
+    about_text: 'Цель церкви «Иисус - Слово Жизни» в Лозове — проповедовать Евангелие Господа Иисуса Христа и направлять людей к живым отношениям с Богом. Мы желаем, чтобы каждая душа познала любовь Божью, жила по Его Слову и возрастала в вере, любви и единстве.',
+    email_placeholder: 'Эл. почта',
     instagram: 'Instagram',
     or: 'или',
     facebook: 'Facebook',
-    form_success: 'Сообщение было успешно отправлено!',
-    form_error: 'Возникла проблема. Пожалуйста, попробуйте снова.',
-    form_network_error: 'Произошла ошибка. Проверьте интернет-соединение и попробуйте снова.',
-    email_error: 'Пожалуйста, введите корректный адрес электронной почты (например: name@email.com)',
+    form_success: 'Ваше сообщение успешно отправлено!',
+    form_error: 'Возникла проблема. Пожалуйста, попробуйте ещё раз.',
+    form_network_error: 'Произошла ошибка. Проверьте подключение к интернету и попробуйте ещё раз.',
+    email_error: 'Пожалуйста, введите действительный адрес электронной почты (например: name@email.com)',
 
-    gallery: "Галерея",
-    gallery_title: "Моменты из жизни церкви",
-    gallery_text: "Различные моменты и события из жизни нашей церкви.",
+    gallery: 'Галерея',
+    gallery_title: 'Моменты из жизни церкви',
+    gallery_text: 'Различные моменты и события из жизни нашей церкви.',
 
-    about_title: "О церкви",
-    about_goal_title: "Наше видение",
-    about_goal_text: "Быть светом в нашем селе и за его пределами, проповедуя Божью любовь через веру, единство и служение.",
+    about_title: 'О церкви',
+    about_goal_title: 'Наше видение',
+    about_goal_text: 'Быть светом в нашем селе и за его пределами, возвещая Божью любовь через веру, единство и служение.',
 
-    faith_value: "Вера",
-    love_value: "Любовь",
-    unity_value: "Единство",
+    faith_value: 'Вера',
+    love_value: 'Любовь',
+    unity_value: 'Единство',
 
-    donate: "Пожертвования",
+    donate: 'Пожертвования',
 
-    hero_subtitle: "Пятидесятническая церковь в Лозове",
-    see_program: "Посмотреть расписание",
-    contact_us_btn: "Связаться с нами",
+    hero_subtitle: 'Пятидесятническая церковь в Лозове',
+    see_program: 'Посмотреть расписание',
+    contact_us_btn: 'Связаться с нами',
 
-    sunday: "Воскресенье",
-    service: "Служение",
-    lozova_service: "Лозова - 10:00",
+    sunday: 'Воскресенье',
+    service: 'Богослужение',
+    lozova_service: 'Лозова - 10:00',
     vorniceni_service: 'Ворничены - 16:00',
 
-    wednesday: "Среда",
-    prayer: "Молитва",
+    wednesday: 'Среда',
+    prayer: 'Молитва',
 
-    saturday: "Суббота",
-    kids_club: "Детский клуб",
-    time_14: "14:00",
+    saturday: 'Суббота',
+    kids_club: 'Детский клуб',
+    time_14: '14:00',
 
     tuesday: 'Вторник',
     friday: 'Пятница',
     youth_evening: 'Молодёжный вечер',
     prayer_time: '18:00',
     time_17: '17:00',
-    teen_evening: "Подростковый вечер",
+    teen_evening: 'Вечер для подростков',
 
-    word_of_god: "Слово Божье",
-    read_bible_daily: "Читайте Библию ежедневно",
+    word_of_god: 'Слово Божье',
+    read_bible_daily: 'Читайте Библию ежедневно',
+    bible_quote: '«Всё Писание богодухновенно и полезно для научения, обличения, исправления и наставления в праведности.»',
+    read_bible_btn: 'Читать Библию',
+    verse_of_day: 'Стих дня',
 
-    bible_quote: "«Все Писание богодухновенно и полезно для научения, обличения, исправления и наставления в праведности.»",
+    generosity: 'Щедрость',
+    support_ministry: 'Поддержите служение',
+    iban_label: 'IBAN:',
+    bank_label: 'Банк:',
+    donation_text: 'Ваше пожертвование помогает поддерживать служение церкви, мероприятия и проекты для общества.',
 
-    read_bible_btn: "Читать Библию",
-
-    verse_of_day: "Стих дня",
-
-    generosity: "Щедрость",
-    support_ministry: "Поддержите служение",
-
-    donation_text: "Ваше пожертвование помогает поддерживать служение церкви, мероприятия и проекты для общества.",
-
-    mia_qr: "MIA QR",
-    mia_text: "Пожертвуйте быстро и безопасно через MIA, отсканировав QR-код.",
-
+    mia_qr: 'MIA QR',
+    mia_text: 'Пожертвуйте быстро и безопасно через MIA, отсканировав QR-код.',
     bank_transfer_subtitle: 'Пожертвовать банковским переводом',
     beneficiary_label: 'Получатель',
     copy: 'Копировать',
     copied: 'Скопировано!',
-    bank_transfer: "Банковский перевод",
+    bank_transfer: 'Банковский перевод',
 
-    footer_subtitle: "Пятидесятническая церковь в Лозове",
-    all_rights_reserved: "Все права защищены.",
-    resources: "Ресурсы",
-    get_involved: "Участвовать",
-    post_time_1: "18:00",
-    post_days_3: "Понедельник – Среда",
-    post_time_3: "09:00 – 15:00",
-    post_location_1: 'Пятидесятническая церковь в Ворниченах, возле примэрии',
-    post_location_3: 'Пятидесятническая церковь в Ворниченах, возле примэрии',
-    event_label: "Событие",
-    kids_label: "Дети",
-    kids_youth_label: "ДЕТИ И МОЛОДЁЖЬ",
-    timothy_ref: "2 Тимофею 3:16",
-    footer_church_name: "ИИСУС — СЛОВО ЖИЗНИ",
-    copyright_text: "© 2026 Иисус Слово Жизни, Лозова.",
-    page_title: "Церковь Иисус Слово Жизни Лозова"
-      }
-    };
+    footer_subtitle: 'Пятидесятническая церковь в Лозове',
+    all_rights_reserved: 'Все права защищены.',
+    resources: 'Ресурсы',
+    get_involved: 'Примите участие',
+    post_days_3: 'Понедельник – Среда',
+    event_label: 'Событие',
+    kids_label: 'Дети',
+    kids_youth_label: 'ДЕТИ И МОЛОДЁЖЬ',
+    timothy_ref: '2 Тимофею 3:16',
+    footer_church_name: 'ИИСУС - СЛОВО ЖИЗНИ',
+    copyright_text: '© 2026 Иисус - Слово Жизни, Лозова.',
+    page_title: 'Церковь Иисус - Слово Жизни, Лозова',
+    menu_open: 'Открыть меню',
+    gallery_left: 'Прокрутить влево',
+    gallery_right: 'Прокрутить вправо',
+    gallery_close: 'Закрыть',
+    gallery_previous: 'Предыдущее изображение',
+    gallery_next: 'Следующее изображение',
+    gallery_image: 'Изображение из галереи',
+    hero_image: 'Главное изображение',
+    mia_image: 'QR-код MIA',
+    bank_name: 'BC „Moldindconbank” S.A.',
+    swift_label: 'Код SWIFT / BIC:',
+    beneficiary_name: 'UNGUREANU ELIZA',
+    footer_instagram: 'Instagram',
+    footer_facebook: 'Facebook'
+  }
+};
+
 
 function setLang(lang) {
-  localStorage.setItem("lang", lang);
+  // Verificăm dacă limba există
+  if (!translations[lang]) {
+    lang = 'ro';
+  }
+
+  localStorage.setItem('lang', lang);
+  document.documentElement.lang = lang;
+
+  // Titlul paginii
+  document.title = translations[lang].page_title;
+
+  // Versetul zilei
   updateDailyVerse(lang);
 
-  if (translations[lang] && translations[lang].page_title) {
-  document.title = translations[lang].page_title;
-}
+  // Traducerea textelor obișnuite
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
 
-  document.querySelectorAll("[data-i18n]").forEach(el => {
-    const key = el.getAttribute("data-i18n");
-    if (translations[lang] && translations[lang][key]) {
+    if (translations[lang][key] !== undefined) {
       el.textContent = translations[lang][key];
+    } else {
+      console.warn(`Lipsește traducerea: ${key} (${lang})`);
     }
   });
 
-  document.querySelectorAll("[data-i18n-html]").forEach(el => {
-    const key = el.getAttribute("data-i18n-html");
-    if (translations[lang] && translations[lang][key]) {
+  // Traducerea conținutului HTML
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    const key = el.getAttribute('data-i18n-html');
+
+    if (translations[lang][key] !== undefined) {
       el.innerHTML = translations[lang][key];
+    } else {
+      console.warn(`Lipsește traducerea HTML: ${key} (${lang})`);
     }
   });
 
-  document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
-    const key = el.getAttribute("data-i18n-placeholder");
-    if (translations[lang] && translations[lang][key]) {
-      el.setAttribute("placeholder", translations[lang][key]);
+  // Traducerea placeholder-elor
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    const key = el.getAttribute('data-i18n-placeholder');
+
+    if (translations[lang][key] !== undefined) {
+      el.setAttribute('placeholder', translations[lang][key]);
+    } else {
+      console.warn(`Lipsește placeholder-ul: ${key} (${lang})`);
     }
   });
 
+  // Traducerea textului alternativ al imaginilor
+  document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+    const key = el.getAttribute('data-i18n-alt');
+
+    if (translations[lang][key] !== undefined) {
+      el.setAttribute('alt', translations[lang][key]);
+    } else {
+      console.warn(`Lipsește traducerea ALT: ${key} (${lang})`);
+    }
+  });
+
+  // Traducerea atributului title
+  document.querySelectorAll('[data-i18n-title]').forEach(el => {
+    const key = el.getAttribute('data-i18n-title');
+
+    if (translations[lang][key] !== undefined) {
+      el.setAttribute('title', translations[lang][key]);
+    } else {
+      console.warn(`Lipsește traducerea TITLE: ${key} (${lang})`);
+    }
+  });
+
+  // Traducerea mesajului de eroare pentru email
   const emailInput = document.querySelector('input[name="email"]');
-  if (emailInput && translations[lang] && translations[lang].email_error) {
+
+  if (emailInput && translations[lang].email_error !== undefined) {
     emailInput.setAttribute('data-error-email', translations[lang].email_error);
   }
 
+  // Închidem meniul mobil după schimbarea limbii
   const menu = document.getElementById('mobile-menu');
+
   if (menu) {
     menu.classList.add('hidden');
   }
