@@ -692,6 +692,30 @@ nav a:hover::after {
   }
 }
 
+.church-name {
+  white-space: nowrap;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+  color: #082e59;
+}
+
+.church-brand {
+  gap: 8px;
+}
+
+.church-divider {
+  height: 36px;
+}
+
+@media (max-width: 767px) {
+  .church-name {
+    font-size: 14px;
+  }
+}
+
+
   </style>
 
   <script 
@@ -769,31 +793,12 @@ nav a:hover::after {
   <span class="church-divider"></span>
 
   <!-- DENUMIREA BISERICII -->
-  <div class="church-brand-text">
-
-    <div class="church-name"
-         data-i18n-html="site_name">
-      <span class="church-first">ISUS –</span>
-      <span class="church-second">CUVÂNTUL VIEȚII</span>
-    </div>
-
-    <!-- LINIA AURIE CURBATĂ -->
-    <svg class="church-underline"
-         viewBox="0 0 400 15"
-         preserveAspectRatio="none"
-         aria-hidden="true">
-      <path d="M0 14 Q200 -14 400 14
-               Q200 0 0 14 Z"
-            fill="#d4a62a"/>
-    </svg>
-
-    <!-- SUBTITLUL -->
-    <div class="church-subtitle"
-         data-i18n="hero_subtitle">
-      Biserica Penticostală din Lozova
-    </div>
-
+<div class="church-brand-text">
+  <div class="church-name" data-i18n-html="site_name">
+    <span class="church-single">ISUS – CUVÂNTUL VIEȚII</span>
   </div>
+</div>
+
 </a>
 
     <!-- Desktop Menu -->
@@ -1983,8 +1988,7 @@ class="hero-background absolute inset-0 w-full h-full object-cover object-center
 <script>
 const translations = {
   ro: {
-    site_name: 'ISUS <span class="text-[#1f2937] font-light"> - CUVÂNTUL VIEȚII</span>',
-    site_name: '<span class="church-first">ISUS –</span><span class="church-second">CUVÂNTUL VIEȚII</span>',
+    site_name: '<span class="church-single">ISUS – CUVÂNTUL VIEȚII</span>',
     verse: '„Cuvântul Tău este o candelă pentru picioarele mele.”',
     welcome_verse: '„Fiindcă atât de mult a iubit Dumnezeu lumea, că a dat pe singurul Lui Fiu, pentru ca oricine crede în El să nu piară, ci să aibă viață veșnică.”',
     verse_ref: 'Ioan 3:16',
@@ -2124,8 +2128,7 @@ const translations = {
   },
 
   en: {
-    site_name: 'JESUS <span class="text-[#1f2937] font-light"> - WORD OF LIFE</span>',
-    site_name: '<span class="church-first">JESUS –</span><span class="church-second">WORD OF LIFE</span>',
+    site_name: '<span class="church-single">JESUS – WORD OF LIFE</span>',
     verse: '“Your word is a lamp to my feet.”',
     welcome_verse: '“For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life.”',
     verse_ref: 'John 3:16',
@@ -2264,8 +2267,7 @@ const translations = {
   },
 
   ru: {
-    site_name: 'ИИСУС <span class="text-[#1f2937] font-light"> - СЛОВО ЖИЗНИ</span>',
-    site_name: '<span class="church-first">ИИСУС –</span><span class="church-second">СЛОВО ЖИЗНИ</span>',
+    site_name: '<span class="church-single">ИИСУС – СЛОВО ЖИЗНИ</span>',
     verse: '«Слово Твоё — светильник ноге моей.»',
     welcome_verse: '«Ибо так возлюбил Бог мир, что отдал Сына Своего Единородного, чтобы всякий верующий в Него не погиб, но имел жизнь вечную.»',
     verse_ref: 'Иоанна 3:16',
